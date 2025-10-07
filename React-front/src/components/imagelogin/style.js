@@ -1,10 +1,10 @@
 import styled from 'styled-components';
 // import logo_depen from '../../images/logo_depen.png';
-import logo_depen from '../../images/ifpr_logo.png';
+import logobanco from '../../images/logobanco.png';
 
 export const Container = styled.div`
     
-    background-image: url( ${logo_depen});
+    background-image: url( ${logobanco});
     background-repeat: no-repeat;
     background-size: cover;
     background-position: center;

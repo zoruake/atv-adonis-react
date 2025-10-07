@@ -21,7 +21,7 @@ import {
     LinkForgot,
 } from "./style"
 
-import logo_depen from '../../images/logo_depen.png';
+import iconbanco from '../../images/iconbanco.png';
 
 export default function FormLogin() {
     
@@ -67,7 +67,7 @@ export default function FormLogin() {
             <BoxIcon>
                 <div></div>
                 <BoxItem>
-                    <Icon src={logo_depen}/>
+                    <Icon src={iconbanco}/>
                 </BoxItem>
                 <div></div>
             </BoxIcon>
@@ -77,7 +77,7 @@ export default function FormLogin() {
                 load 
                 ?
                     <Container className="d-flex justify-content-center mt-5">
-                        <OrbitProgress variant="spokes" color="#32cd32" size="medium" text="" textColor="" />
+                        <OrbitProgress variant="spokes" color="#FFFF00" size="medium" text="" textColor="" />
                     </Container>
                 :
                     <>
